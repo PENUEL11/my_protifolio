@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENUEL & THIMOTHEE Portfolio</title>
+    <style>
+       /* CSS Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --card-border: #334155;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Header Styles with Image integration */
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--card-border);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 20px rgba(30, 171, 171, 0.2);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: var(--accent);
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        /* Section Generic Styles */
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            border-left: 4px solid var(--accent);
+            padding-left: 0.75rem;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background-color: var(--bg-secondary);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--card-border);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .skill-card h3 {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Projects List */
+        .project-card {
+            background-color: var(--bg-secondary);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--card-border);
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .project-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-tags {
+            margin-bottom: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tag {
+            background-color: var(--bg-primary);
+            color: var(--accent);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            border: 1px solid var(--card-border);
+        }
+
+        .project-details ul {
+            list-style-position: inside;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+        }
+
+        /* Contact Section */
+        .contact-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            background-color: var(--bg-secondary);
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            border: 1px solid var(--card-border);
+            transition: all 0.3s ease;
+        }
+
+        /* Interactive Hover States */
+        .contact-links a:hover, .project-card:hover, .skill-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Header Section -->
+        <header>
+            <!-- Embedded Profile Image -->
+            <img src= "C:\Users\USER\Pictures\Screenshots\Screenshot 2026-05-08 031242.png" alt="PENUEL & THIMOTHEE" class="profile-img">
+            <h1>PENUEL & THIMOTHEE</h1>
+            <p>UI/UX Designer & Frontend Programmer</p>
+        </header>
+
+        <!-- Technical Skills Section -->
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>UX/UI Design</h3>
+                    <p>User research, wireframing, interactive prototyping, and building cohesive design systems for intuitive user journeys.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Graphic Design</h3>
+                    <p>Typography selection, color theory, layout design, branding, and asset creation for digital environments.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>HTML & CSS</h3>
+                    <p>Semantic structures, modern layout techniques (Grid/Flexbox), and fluid responsive behavior across devices.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Dynamic user interfaces, logic implementation, DOM manipulation, and handling asynchronous API requests.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Version Control (Git)</h3>
+                    <p>Branching structures, merge management, clean version tracking, and collaborative workflows on GitHub.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Project Requirements</h3>
+                    <p>Analyzing technical constraints, defining scope, scope mapping, and detailed developer documentation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section>
+            <h2>Featured Projects</h2>
+            
+            <!-- Project 1 -->
+            <div class="project-card">
+                <h3>Portifolio website</h3>
+                <div class="project-tags">
+                    <span class="tag">UX/UI Design</span>
+                    <span class="tag">Graphic Design</span>
+                    <span class="tag">HTML5/CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-details">
+                    <p><strong>Project Requirements:</strong> Redesign and build an online storefront to lower cart abandonment rates by improving usability.</p>
+                    <ul>
+                        <li>Created custom visual brand assets and structured a clean typography pairing layout.</li>
+                        <li>Designed user flows in prototypes before writing accessible HTML/CSS code.</li>
+                        <li>Isolated feature changes using structured Git workflow branches during development.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <h3>Requirement Analytics Dashboard</h3>
+                <div class="project-tags">
+                    <span class="tag">UX/UI Design</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Git</span>
+                </div>
+                <div class="project-details">
+                    <p><strong>Project Requirements:</strong> Design a system for tracking dense engineering metrics without overwhelming non-technical managers.</p>
+                    <ul>
+                        <li>Wireframed data visual dashboards ensuring clean information hierarchy.</li>
+                        <li>Programmed flexible, theme-responsive layouts with real-time UI data updates.</li>
+                        <li>Maintained strict version control history utilizing pull requests to safely iterate design updates.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section>
+            <h2>Get In Touch</h2>
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com">On Youtube</a>
+                <a href=https://www.youtube.com/results?search_query=kuzo+divine>GitHub</a>
+                <a href=https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox>Email Me</a>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
