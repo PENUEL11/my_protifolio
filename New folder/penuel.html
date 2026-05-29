@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+ <meta name="PENUEL MUGISHA" content="penuel portfolio">
+  <title>Penuel Mugisha Portfolio</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    /* CREATE ACCOUNT PAGE */
+    #register-page{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+    }
+
+    .register-box{
+      background:#1e293b;
+      padding:40px;
+      width:380px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 5px 20px rgba(0,0,0,0.4);
+    }
+
+    .register-box h1{
+      color:#38bdf8;
+      margin-bottom:10px;
+      font-size:35px;
+    }
+
+    .register-box p{
+      margin-bottom:25px;
+      color:#cbd5e1;
+    }
+
+    .register-box input{
+      width:100%;
+      padding:14px;
+      margin-bottom:15px;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+    }
+
+    .register-box button{
+      width:100%;
+      padding:14px;
+      background:#2563eb;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .register-box button:hover{
+      background:#38bdf8;
+    }
+
+    /* PORTFOLIO */
+    .hidden{
+      display:none;
+    }
+
+    header{
+      background:#1e293b;
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    header h1{
+      font-size:45px;
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    header p{
+      color:#cbd5e1;
+      font-size:18px;
+    }
+
+    section{
+      padding:50px 10%;
+    }
+
+    section h2{
+      color:#38bdf8;
+      margin-bottom:20px;
+      font-size:30px;
+    }
+
+    /* ABOUT */
+    .about p{
+      line-height:1.8;
+      color:#e2e8f0;
+    }
+
+    /* SKILLS */
+    .skills-container{
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+
+    .skill-box{
+      background:#1e40af;
+      width:300px;
+      padding:20px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .skill-box:hover{
+      transform:translateY(-5px);
+      background:#2563eb;
+    }
+
+    .skill-box h3{
+      margin-bottom:10px;
+      color:white;
+    }
+
+    .skill-box p{
+      line-height:1.6;
+      color:#e2e8f0;
+      font-size:14px;
+    }
+
+    /* PROJECTS */
+    .project-card{
+      background:#1e293b;
+      padding:20px;
+      margin-top:20px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .project-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .project-card h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    /* CONTACT */
+    .contact{
+      background:#1e293b;
+      text-align:center;
+      padding:40px;
+    }
+
+    .contact p{
+      margin-top:10px;
+      color:#e2e8f0;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+
+      .skills-container{
+        flex-direction:column;
+      }
+
+      .skill-box{
+        width:100%;
+      }
+
+      .register-box{
+        width:90%;
+      }
+
+      header h1{
+        font-size:35px;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- CREATE ACCOUNT PAGE -->
+  <section id="register-page">
+
+    <div class="register-box">
+
+      <h1>Create Account</h1>
+
+      <p>
+        Create your account before visiting Penuel Mugisha Portfolio
+      </p>
+
+      <form id="registerForm">
+
+        <input type="text" placeholder="Enter Full Name" required>
+
+        <input type="email" placeholder="Enter Email Address" required>
+
+        <input type="password" placeholder="Create Password" required>
+
+        <button type="submit">
+          Create Account
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO -->
+  <div id="portfolio" class="hidden">
+
+    <header>
+
+      <h1>Penuel Mugisha</h1>
+
+      <p>
+        Frontend Designer | Level 3 Software Development Student
+      </p>
+
+    </header>
+
+    <!-- ABOUT -->
+    <section class="about">
+
+      <h2>About Me</h2>
+
+      <p>
+        I am Penuel Mugisha, a Level 3 Software Development student
+        passionate about frontend design and modern web development.
+        I enjoy creating responsive and user-friendly websites using
+        HTML, CSS and JavaScript.
+      </p>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+
+      <h2>My Skills</h2>
+
+      <div class="skills-container">
+
+        <div class="skill-box">
+
+          <h3>HTML</h3>
+
+          <p>
+            I use HTML to create webpage structures including forms,
+            tables, navigation bars and complete website layouts.
+          </p>
+
+        </div>
+
+        <div class="skill-box">
+
+          <h3>CSS</h3>
+
+          <p>
+            I use CSS to design attractive and responsive websites with
+            animations, layouts, colors and modern styles.
+          </p>
+
+        </div>
+
+        <div class="skill-box">
+
+          <h3>JavaScript</h3>
+
+          <p>
+            I use JavaScript to make websites interactive through
+            buttons, validation, sliders and dynamic content.
+          </p>
+
+        </div>
+
+        <div class="skill-box">
+
+          <h3>Responsive Design</h3>
+
+          <p>
+            I create websites that work properly on desktops,
+            tablets and mobile phones.
+          </p>
+
+        </div>
+
+        <div class="skill-box">
+
+          <h3>Git & GitHub</h3>
+
+          <p>
+            I use Git and GitHub for version control,
+            project collaboration and code management.
+          </p>
+
+        </div>
+
+        <div class="skill-box">
+
+          <h3>UI/UX Design</h3>
+
+          <p>
+            I design simple and user-friendly interfaces
+            that improve user experience.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+
+      <h2>Projects</h2>
+
+      <div class="project-card">
+
+        <h3>Student Management System</h3>
+
+        <p>
+          A frontend system for managing student information.
+        </p>
+
+      </div>
+
+      <div class="project-card">
+
+        <h3>Course Registration Website</h3>
+
+        <p>
+          A responsive website for course registration.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+
+      <h2>Contact Me</h2>
+
+      <p>Email: penuel@example.com</p>
+
+      <p>Phone: +250 7XX XXX XXX</p>
+
+    </section>
+
+  </div>
+
+  <script>
+
+    const registerForm = document.getElementById("registerForm");
+
+    registerForm.addEventListener("submit", function(e){
+
+      e.preventDefault();
+
+      alert("Account Created Successfully!");
+
+      document.getElementById("register-page").style.display = "none";
+
+      document.getElementById("portfolio").classList.remove("hidden");
+
+    });
+
+  </script>
+
+</body>
+</html>
